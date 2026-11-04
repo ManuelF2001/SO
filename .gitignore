@@ -1,0 +1,16 @@
+# Build output
+*.o
+bin/
+obj/
+cmake-build-*/
+programa-principal
+programa-testes
+programa-interativo
+resultados/
+
+# IDE / OS
+.idea/
+.vscode/
+*.Zone.Identifier
+*Zone.Identifier
+.DS_Store
